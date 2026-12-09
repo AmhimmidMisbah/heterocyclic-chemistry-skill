@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this skill in your work, please cite it as below."
+title: "Heterocyclic Organic Chemistry: an agent skill for synthesis, spectra, bioassay interpretation and manuscript writing"
+type: software
+version: 0.1.0
+date-released: 2026-12-09
+license: MIT
+authors:
+  - family-names: "Misbah"
+    given-names: "Amhimmid"
+    orcid: "https://orcid.org/0000-0001-6059-4136"
+    affiliation: "Kastamonu University, Türkiye"
+keywords:
+  - heterocyclic chemistry
+  - isatin
+  - thiosemicarbazone
+  - NMR interpretation
+  - agent skill
+repository-code: "https://github.com/AmhimmidMisbah/heterocyclic-chemistry-skill"
+abstract: "A skill for AI coding and chat assistants that guides work on N-, S- and O-heterocycles: reaction planning and mechanisms, NMR/IR/MS interpretation, antioxidant and antibacterial assay interpretation, and manuscript writing with verified references."
