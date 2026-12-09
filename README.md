@@ -1,5 +1,7 @@
 # Heterocyclic organic chemistry skill
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25005018.svg)](https://doi.org/10.5281/zenodo.25005018)
+
 An agent skill (a folder with a `SKILL.md`) for AI assistants such as Claude. It guides work on N-, S- and O-heterocycles:
 
 - synthesis planning, mechanisms and troubleshooting (isatin, Schiff base, hydrazone and thiosemicarbazone chemistry, named ring syntheses);
@@ -44,9 +46,9 @@ This is guidance for an assistant, not a substitute for the primary literature, 
 
 ## How to cite
 
-If the skill helps your work, please cite it. GitHub shows a "Cite this repository" button from `CITATION.cff`. Once a release has a DOI (Zenodo), cite that DOI.
+If the skill helps your work, please cite it. GitHub shows a "Cite this repository" button from `CITATION.cff`. The DOI below always resolves to the latest release.
 
-> Misbah, A. (2026). *Heterocyclic organic chemistry: an agent skill for synthesis, spectra, bioassay interpretation and manuscript writing* (Version 0.1.0) [Computer software]. https://github.com/AmhimmidMisbah/heterocyclic-chemistry-skill
+> Misbah, A. (2026). *Heterocyclic organic chemistry: an agent skill for synthesis, spectra, bioassay interpretation and manuscript writing* (Version 0.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25005018
 
 ## Contributing
 
